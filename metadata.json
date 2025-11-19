@@ -1,0 +1,7 @@
+{
+  "name": "Studio AI Fashion",
+  "description": "Transform photos of clothes into professional fashion models in a studio setting using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
